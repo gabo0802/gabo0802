@@ -2,9 +2,10 @@
 
 # Hello 🌎
 
-- Compuer Science Major and Business Administration and Economics Minor at the **University of Florida** 🐊
+- Graduate from the **University of Florida** 🐊 with a Computer Science Major and Business Administration and Economics Minors 
 - Prev SWE Intern @ **Google** and **Electronic Arts**
 - **ColorStack** and **SHPE** Member, **HSF** Scholar
+- Currently a Software Engineer at the **EA SPORTS Academy** program
 - Mostly a front-end developer, but with experience in tons of other tools, see some of what I've worked with below ~
 
 <h3 align="left">Connect with me:</h3>
@@ -16,19 +17,6 @@
 <h2 align="left">Activity:</h2>
 
 [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=gabo0802&theme=rogue&area=true&hide_border=true&days=30&custom_title=My%20Last%2030%20Days%20In%20Contributions!)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-<div align="center">
-  <a href="https://github.com/gabo0802">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=gabo0802&show_icons=true&locale=en&layout=donut&theme=dracula" alt="gabo0802"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gabo0802&show_icons=true&locale=en&layout=compact&theme=dracula" alt="gabo0802"/>
-  </a>
-
-<p align="center">
-  <a href="https://github.com/gabo0802">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=gabo0802&&theme=dracula" alt="gabo0802" />
-  </a>
-</p>
-</div>
 
 ------
 <h3 align="left">Languages and Tools:</h3>
@@ -120,7 +108,7 @@
 ------
 [Gabriel Castejon](https://github.com/gabo0802)
 
-Last Updated: 03/23/2025
+Last Updated: 01/11/2026
 
 Original Source for this README Template: [By Renato Resabala](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/RResabala2015.md)
 
