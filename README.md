@@ -5,7 +5,7 @@
 - Graduate from the **University of Florida** 🐊 with a Computer Science Major and Business Administration and Economics Minors 
 - Prev SWE Intern @ **Google** and **Electronic Arts**
 - **ColorStack** and **SHPE** Member, **HSF** Scholar
-- Currently a Software Engineer at the **EA SPORTS Academy** program
+- Currently a Software Engineer Electronic Arts
 - Mostly a front-end developer, but with experience in tons of other tools, see some of what I've worked with below ~
 
 <h3 align="left">Connect with me:</h3>
